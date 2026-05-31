@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vela — Viagens que Transformam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/definicoes.css">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="main-nav">
+    <a href="#" class="nav-logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 22c2-3 4-3 6-1.5s4 1.5 6 0 4-1.5 6 0" />
+        <path d="M12 2L8 13h8L12 2z" />
+      </svg>
+      Vela
+    </a>
+    <ul class="nav-links">
+      <li><a href="#destinos">Destinos</a></li>
+      <li><a href="#experiencia">Experiências</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="#contato" class="nav-cta">Planejar Viagem</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+    <ul>
+      <li><a href="#destinos" class="m-link">Destinos</a></li>
+      <li><a href="#experiencia" class="m-link">Experiências</a></li>
+      <li><a href="#sobre" class="m-link">Sobre <em>nós</em></a></li>
+      <li><a href="#contato" class="m-link">Contato</a></li>
+    </ul>
+    <div class="mobile-menu-footer">
+      <a href="#contato" class="mobile-menu-cta m-link">
+        Planejar minha viagem
+        <svg width="15" height="15" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 7h12M8 3l4 4-4 4" />
+        </svg>
+      </a>
+      <div class="mobile-menu-contact">
+        <span>Fale conosco</span>
+        <strong>contato@vela.com.br · 0800 000 0000</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="img/anders-jilden-cYrMQA7a3Wc-unsplash.jpg" alt="Paisagem montanhosa ao entardecer">
+    </div>
+    <div style="position:relative;z-index:1">
+      <p class="hero-badge">Curadoria de Viagens Exclusivas</p>
+      <h1 class="hero-title">
+        <span class="line"><span>O mundo <em>espera</em></span></span>
+        <span class="line"><span>por você</span></span>
+      </h1>
+      <p class="hero-sub">Criamos experiências de viagem que ficam para sempre na memória. Destinos cuidadosamente escolhidos, momentos autenticamente vividos.</p>
+      <div class="hero-actions">
+        <a href="#destinos" class="btn-primary">
+          Explorar Destinos
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M1 7h12M8 3l4 4-4 4" />
+          </svg>
+        </a>
+        <a href="#sobre" class="btn-ghost">
+          <svg viewBox="0 0 30 30" fill="none">
+            <circle class="play-circle" cx="15" cy="15" r="14" stroke="rgba(255,255,255,.5)" stroke-width="1" />
+            <path d="M12 10l8 5-8 5z" fill="currentColor" />
+          </svg>
+          Nossa história
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item">Santorini</span><span class="marquee-item">Quioto</span><span class="marquee-item">Patagônia</span><span class="marquee-item">Marrakech</span><span class="marquee-item">Bali</span><span class="marquee-item">Lapônia</span><span class="marquee-item">Toscana</span>
+      <span class="marquee-item">Santorini</span><span class="marquee-item">Quioto</span><span class="marquee-item">Patagônia</span><span class="marquee-item">Marrakech</span><span class="marquee-item">Bali</span><span class="marquee-item">Lapônia</span><span class="marquee-item">Toscana</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-item reveal">
+      <div class="stat-num">12<span class="unit">+</span></div>
+      <div class="stat-label">Anos de experiência</div>
+    </div>
+    <div class="stat-item reveal reveal-d1">
+      <div class="stat-num">84</div>
+      <div class="stat-label">Destinos disponíveis</div>
+    </div>
+    <div class="stat-item reveal reveal-d2">
+      <div class="stat-num">9.4<span class="unit">k</span></div>
+      <div class="stat-label">Viajantes satisfeitos</div>
+    </div>
+    <div class="stat-item reveal reveal-d3">
+      <div class="stat-num">100<span class="unit">%</span></div>
+      <div class="stat-label">Roteiros personalizados</div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="intro" id="sobre">
+    <div>
+      <div class="section-eyebrow reveal">Quem somos</div>
+      <h2 class="reveal">Viagens que <em>transformam</em> perspectivas</h2>
+      <p class="intro-body reveal reveal-d1">Não vendemos pacotes. Criamos experiências únicas pensadas para quem quer ver o mundo de verdade — sem pressa, com profundidade, com significado. Cada roteiro é construído à mão, para cada viajante.</p>
+      <a href="#destinos" class="intro-cta reveal reveal-d2">
+        Conhecer destinos
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 7h12M8 3l4 4-4 4" />
+        </svg>
+      </a>
+    </div>
+    <div class="intro-visual reveal reveal-d1">
+      <div class="intro-img-main">
+        <img src="img/boat.jpg" alt="Viajante contemplando paisagem montanhosa">
+      </div>
+      <div class="intro-img-float">
+        <img src="img/mike-swigunski-6SgLJg7kM7E-unsplash.jpg" alt="Destino natural exuberante">
+      </div>
+      <div class="intro-tag">Desde 2012</div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="destinations" id="destinos">
+    <div class="destinations-header reveal">
+      <h2>Destinos em <em>destaque</em></h2>
+      <a href="#" class="dest-link">Ver todos<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 7h12M8 3l4 4-4 4" />
+        </svg></a>
+    </div>
+    <div class="dest-grid">
+      <div class="dest-card reveal">
+        <img src="img/santorini.jpg" alt="Santorini, Grécia">
+        <div class="dest-overlay">
+          <div class="dest-region">Europa · Mediterrâneo</div>
+          <div class="dest-name">Santorini,<br>Grécia</div>
+          <div class="dest-price">A partir de R$ 12.400 / pessoa</div>
+        </div>
+        <div class="dest-arrow">→</div>
+      </div>
+      <div class="dest-card reveal reveal-d1">
+        <img src="img/quioto.jpg" alt="Quioto, Japão">
+        <div class="dest-overlay">
+          <div class="dest-region">Ásia · Oriente</div>
+          <div class="dest-name">Quioto,<br>Japão</div>
+          <div class="dest-price">A partir de R$ 15.800 / pessoa</div>
+        </div>
+        <div class="dest-arrow">→</div>
+      </div>
+      <div class="dest-card reveal reveal-d2">
+        <img src="img/marroco.jpg" alt="Marrakech, Marrocos">
+        <div class="dest-overlay">
+          <div class="dest-region">África · Norte</div>
+          <div class="dest-name">Marrakech,<br>Marrocos</div>
+          <div class="dest-price">A partir de R$ 9.200 / pessoa</div>
+        </div>
+        <div class="dest-arrow">→</div>
+      </div>
+      <div class="dest-card reveal reveal-d1">
+        <img src="img/torres del paine.jpg" alt="Patagônia">
+        <div class="dest-overlay">
+          <div class="dest-region">América do Sul · Patagônia</div>
+          <div class="dest-name">Torres del Paine</div>
+          <div class="dest-price">A partir de R$ 10.600 / pessoa</div>
+        </div>
+        <div class="dest-arrow">→</div>
+      </div>
+      <div class="dest-card reveal reveal-d2">
+        <img src="img/bali.jpg" alt="Bali, Indonésia">
+        <div class="dest-overlay">
+          <div class="dest-region">Ásia · Sudeste</div>
+          <div class="dest-name">Bali,<br>Indonésia</div>
+          <div class="dest-price">A partir de R$ 8.900 / pessoa</div>
+        </div>
+        <div class="dest-arrow">→</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experiencia">
+    <div class="exp-visual reveal">
+      <div class="exp-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=85&auto=format" alt="Grupo viajando junto"></div>
+      <div class="exp-img"><img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=400&q=85&auto=format" alt="Caminho em destino exótico"></div>
+      <div class="exp-quote">
+        <p>"Voltar para casa com mais histórias do que fotos — essa é a viagem que vale a pena."</p>
+        <cite>— Filosofia Vela</cite>
+      </div>
+    </div>
+    <div class="exp-text">
+      <div class="section-eyebrow reveal">Por que a Vela</div>
+      <h2 class="reveal">Cada detalhe, <em>cuidadosamente</em> planejado</h2>
+      <p class="reveal reveal-d1">Da escolha da hospedagem ao restaurante escondido que só os locais conhecem — cuidamos de tudo para que você só precise se preocupar em vivenciar cada momento.</p>
+      <div class="exp-features">
+        <div class="exp-feature reveal reveal-d1">
+          <div class="exp-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l-6-3V3l6 3 6-3 6 3v12l-6-3-6 3z" />
+              <path d="M9 6v12M15 3v12" />
+            </svg></div>
+          <div class="exp-feature-text"><strong>Roteiros sob medida</strong><span>Criados do zero para o seu perfil de viajante, ritmo e interesses</span></div>
+        </div>
+        <div class="exp-feature reveal reveal-d2">
+          <div class="exp-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="7" r="3" />
+              <path d="M3 21v-2a4 4 0 014-4h4a4 4 0 014 4v2M16 3.13a4 4 0 010 7.75M21 21v-2a4 4 0 00-3-3.85" />
+            </svg></div>
+          <div class="exp-feature-text"><strong>Guias locais especializados</strong><span>Parceiros nativos em cada destino para experiências autênticas</span></div>
+        </div>
+        <div class="exp-feature reveal reveal-d3">
+          <div class="exp-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+            </svg></div>
+          <div class="exp-feature-text"><strong>Suporte 24h em viagem</strong><span>Nossa equipe disponível em qualquer fuso horário, sempre</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial">
+    <div class="testimonial-bg"></div>
+    <div class="testimonial-inner reveal">
+      <div class="testimonial-mark">"</div>
+      <blockquote>A Vela não organizou apenas uma viagem. Criou os <em>melhores momentos</em> da nossa vida. O Japão que vivemos nada tinha a ver com o dos guias turísticos — era real, era profundo.</blockquote>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80&auto=format" alt="Mariana Costa"></div>
+        <div class="testimonial-info">
+          <strong>Mariana Costa</strong>
+          <span>São Paulo, SP · Viagem ao Japão, 2024</span>
+          <div class="testimonial-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contato">
+    <div>
+      <div class="section-eyebrow reveal">Comece agora</div>
+      <h2 class="reveal">Pronto para a sua próxima <em>grande aventura?</em></h2>
+      <p class="reveal reveal-d1">Conte-nos sobre o seu sonho de viagem. Em até 48h, um de nossos consultores entra em contato com um roteiro personalizado para você.</p>
+      <div class="cta-trust reveal reveal-d2">
+        <div class="cta-trust-item"><strong>48h</strong><span>Para o primeiro roteiro</span></div>
+        <div class="cta-trust-item"><strong>0</strong><span>Compromisso inicial</span></div>
+        <div class="cta-trust-item"><strong>4.9★</strong><span>Avaliação média</span></div>
+      </div>
+    </div>
+    <div class="cta-form reveal reveal-d1">
+      <h3>Planejar minha viagem</h3>
+      <form>
+        <div class="form-row">
+          <div class="form-group"><label>Nome</label><input type="text" placeholder="Seu nome"></div>
+          <div class="form-group"><label>Email</label><input type="email" placeholder="seu@email.com"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Destino de interesse</label><select>
+              <option value="">Selecione...</option>
+              <option>Europa</option>
+              <option>Ásia</option>
+              <option>África</option>
+              <option>América do Sul</option>
+              <option>Oceania</option>
+              <option>Ainda não sei</option>
+            </select></div>
+          <div class="form-group"><label>Período estimado</label><select>
+              <option value="">Selecione...</option>
+              <option>Próximos 3 meses</option>
+              <option>3 a 6 meses</option>
+              <option>6 a 12 meses</option>
+              <option>Mais de 1 ano</option>
+            </select></div>
+        </div>
+        <div class="form-row full">
+          <div class="form-group"><label>Número de viajantes</label><select>
+              <option>Viagem solo</option>
+              <option>Casal</option>
+              <option>Família (até 4)</option>
+              <option>Grupo (5+)</option>
+            </select></div>
+        </div>
+        <button type="submit" class="form-submit">Solicitar meu roteiro personalizado →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-text">Vela</div>
+        <p>Curadoria de viagens que conectam pessoas ao mundo com autenticidade, propósito e beleza.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+            </svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Destinos</h4>
+        <ul>
+          <li><a href="#">Europa</a></li>
+          <li><a href="#">Ásia</a></li>
+          <li><a href="#">África</a></li>
+          <li><a href="#">Américas</a></li>
+          <li><a href="#">Oceania</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>A Vela</h4>
+        <ul>
+          <li><a href="#">Nossa história</a></li>
+          <li><a href="#">Como funciona</a></li>
+          <li><a href="#">Depoimentos</a></li>
+          <li><a href="#">Blog de viagens</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="#">WhatsApp</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">contato@vela.com.br</a></li>
+          <li><a href="#">0800 000 0000</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Vela Viagens. Todos os direitos reservados.</p>
+      <p>Imagens: Unsplash · Fontes: Google Fonts</p>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('main-nav');
+    const hamburger = document.getElementById('hamburger');
+    const body = document.body;
+
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    function closeMenu() {
+      body.classList.remove('menu-open', 'no-scroll');
+      hamburger.setAttribute('aria-expanded', 'false');
+      hamburger.setAttribute('aria-label', 'Abrir menu');
+    }
+    function openMenu() {
+      body.classList.add('menu-open', 'no-scroll');
+      hamburger.setAttribute('aria-expanded', 'true');
+      hamburger.setAttribute('aria-label', 'Fechar menu');
+    }
+
+    hamburger.addEventListener('click', () => {
+      if (body.classList.contains('menu-open')) { closeMenu(); }
+      else { openMenu(); }
+    });
+
+    document.querySelectorAll('.m-link').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && body.classList.contains('menu-open')) closeMenu();
+    });
+
+    window.matchMedia('(min-width: 769px)').addEventListener('change', e => {
+      if (e.matches) closeMenu();
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    document.querySelector('form').addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('.form-submit');
+      btn.textContent = '✓ Solicitação enviada! Em breve entraremos em contato.';
+      btn.style.background = 'var(--copper)';
+      btn.disabled = true;
+    });
+  </script>
+</body>
+
+</html>
